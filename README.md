@@ -1,4 +1,4 @@
-# 🛡️ Rapports de TP — Master 2 Cybersécurité (pfSense, Suricata HA & JumpServer PAM)
+#  Rapports de TP — Master 2 Cybersécurité (pfSense, Suricata HA & JumpServer PAM)
 
 Ce dépôt rassemble les **3 comptes rendus complets** du projet d'infrastructure sécurisée réalisé sous **VMware Workstation**, illustrés par **39 captures d'écran réelles** issues du laboratoire (tous les secrets et mots de passe sont masqués conformément aux bonnes pratiques de sécurité).
 
@@ -6,11 +6,11 @@ Ce dépôt rassemble les **3 comptes rendus complets** du projet d'infrastructur
 
 ## 📑 Sommaire des 3 Travaux Pratiques
 
-| # | Travail Pratique | Périmètre technique | Captures | Statut |
+| # | Travail Pratique | Périmètre technique  | Statut |
 | :-: | :--- | :--- | :-: | :-: |
-| **1** | **[TP 1 — pfSense, Suricata IDS & Haute Disponibilité](./tp1-pfsense-suricata-ha/README.md)** | 8 interfaces (`WAN` + `VMnet1..7`), **Suricata 6.0.4** (11 549 signatures ETOpen), clonage `pfSense2`, **pfsync**, **XMLRPC HTTPS**, **6 VIP CARP** (`VHID 10..60`), test de basculement `MASTER ↔ BACKUP`, questions 50–55. | 15 | ✅ 11/11 |
-| **2** | **[TP 2 — JumpServer PAM : Installation, RBAC, Command Filter & MFA](./tp2-jumpserver-installation-rbac/README.md)** | Déploiement **JumpServer v5.3.0-ce** sous Docker (`192.168.10.10`), serveur cible **DMZ-WEB-01** (`192.168.20.5`), politique pare-feu pfSense (Section 4.3), 3 comptes Linux (`adminsys`, `operateur`, `technicien`), 3 profils & groupes, autorisations **RBAC**, ACL **`BLOCK-TECHNICIEN`**, **MFA TOTP**. | 11 | ✅ 6/6 |
-| **3** | **[TP 3 — JumpServer PAM Avancé : Comptes, Secrets, Applications & Audit](./tp3-jumpserver-pam-comptes-secrets-audit/README.md)** | Désactivation isolation Docker Ansible, découverte **`DISCOVERY-DMZ-01`**, envoi **`ENVOI-TEST-DMZ`** (`pamtest`), chiffrement & sauvegarde **`BACKUP-ADMIN-DMZ-01`** (mot de passe divisé, 2 destinataires), application **`ROUNDCUBE-DMZ`**, session SSH enregistrée via **Koko**, audit & questions 52–58. | 13 | ✅ 12/12 |
+| **1** | **[TP 1 — pfSense, Suricata IDS & Haute Disponibilité](./tp1-pfsense-suricata-ha/README.md)** | 8 interfaces (`WAN` + `VMnet1..7`), **Suricata 6.0.4** (11 549 signatures ETOpen), clonage `pfSense2`, **pfsync**, **XMLRPC HTTPS**, **6 VIP CARP** (`VHID 10..60`), test de basculement `MASTER ↔ BACKUP`, questions 50–55.  | ✅ 11/11 |
+| **2** | **[TP 2 — JumpServer PAM : Installation, RBAC, Command Filter & MFA](./tp2-jumpserver-installation-rbac/README.md)** | Déploiement **JumpServer v5.3.0-ce** sous Docker (`192.168.10.10`), serveur cible **DMZ-WEB-01** (`192.168.20.5`), politique pare-feu pfSense (Section 4.3), 3 comptes Linux (`adminsys`, `operateur`, `technicien`), 3 profils & groupes, autorisations **RBAC**, ACL **`BLOCK-TECHNICIEN`**, **MFA TOTP**.  | ✅ 6/6 |
+| **3** | **[TP 3 — JumpServer PAM Avancé : Comptes, Secrets, Applications & Audit](./tp3-jumpserver-pam-comptes-secrets-audit/README.md)** | Désactivation isolation Docker Ansible, découverte **`DISCOVERY-DMZ-01`**, envoi **`ENVOI-TEST-DMZ`** (`pamtest`), chiffrement & sauvegarde **`BACKUP-ADMIN-DMZ-01`** (mot de passe divisé, 2 destinataires), application **`ROUNDCUBE-DMZ`**, session SSH enregistrée via **Koko**, audit & questions 52–58.  | ✅ 12/12 |
 
 ---
 
