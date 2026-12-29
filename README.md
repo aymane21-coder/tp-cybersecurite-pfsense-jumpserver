@@ -42,11 +42,34 @@ flowchart TB
 
 ---
 
+## 🛠️ Reproduire le laboratoire (`configs/` & `scripts/`)
+
+Les images disques `.vmdk` dépassant les limites GitHub, toute la configuration du lab est fournie de façon **légère, reproductible et anonymisée** :
+
+- **[Guide de reproduction pas à pas](./configs/README.md)** (réseaux VMware `VMnet1..7`, import pfSense et exécution des scripts)
+- **Configs pfSense anonymisées** : [`pfsense1-config.anonymized.xml`](./configs/pfsense1-config.anonymized.xml) & [`pfsense2-config.anonymized.xml`](./configs/pfsense2-config.anonymized.xml)
+- **Config JumpServer exemple** : [`jumpserver-config.example.txt`](./configs/jumpserver-config.example.txt)
+- **Scripts de provisioning** :
+  - [`scripts/setup_dmz_web01.sh`](./scripts/setup_dmz_web01.sh) — Déploiement `DMZ-WEB-01` (Netplan, Nginx, comptes Linux & sudoers)
+  - [`scripts/setup_jumpserver.sh`](./scripts/setup_jumpserver.sh) — Déploiement `JumpServer` (Netplan, Docker, JumpServer CE)
+  - [`scripts/configure_jumpserver_pam.py`](./scripts/configure_jumpserver_pam.py) — Configuration complète TP 2 & TP 3 (Actifs, RBAC, Command Filter, MFA, Discovery, Push, Backup, App Web)
+
+---
+
 ## 🗂️ Structure du dépôt
 
 ```text
 .
 ├── README.md
+├── configs/
+│   ├── README.md
+│   ├── pfsense1-config.anonymized.xml
+│   ├── pfsense2-config.anonymized.xml
+│   └── jumpserver-config.example.txt
+├── scripts/
+│   ├── setup_dmz_web01.sh
+│   ├── setup_jumpserver.sh
+│   └── configure_jumpserver_pam.py
 ├── tp1-pfsense-suricata-ha/
 │   ├── README.md
 │   └── images/ (15 captures WebGUI pfSense1 & pfSense2)
