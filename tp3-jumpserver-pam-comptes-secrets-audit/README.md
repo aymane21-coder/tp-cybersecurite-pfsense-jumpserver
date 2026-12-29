@@ -77,20 +77,20 @@ Session SSH réelle établie via **JumpServer Koko (port 2222)** par **`Administ
 
 ## 7. Bilan des 12 preuves (Section 18)
 
-| N° | Preuve attendue | Fichier | Statut & Résultat observé |
-| :-: | :--- | :--- | :--- |
-| **1** | Actif `DMZ-WEB-01` & comptes | `C01`, `C02` | ✅ `192.168.20.5` dans `/DEFAULT/DMZ`, inventaire cohérent. |
-| **2** | Paramètre Ansible | `C03` | ✅ `Isolation Docker pour Ansible` désactivée. |
-| **3** | Tâche `DISCOVERY-DMZ-01` | `C04` | ✅ Configurée avec `adminsys` privilégié. |
-| **4** | Journal de découverte | `C05` | ✅ **Succès** (`6.31 s`), 5 comptes Linux découverts et synchronisés. |
-| **5** | Tâche `ENVOI-TEST-DMZ` | `C06` | ✅ Compte `pamtest` + vérification post-modification. |
-| **6** | Vérification `pamtest` | `C07` + CLI | ✅ **Succès** (`6.36 s`) et `uid=1004(pamtest) gid=1005(pamtest)`. |
-| **7** | Préférences de chiffrement | `C08` | ✅ Configuré pour `admin` et `admin.m2`, sans mot de passe visible. |
-| **8** | Tâche `BACKUP-ADMIN-DMZ-01` | `C09` | ✅ *Mot de passe divisé*, 2 destinataires distincts (`admin`, `admin.m2`). |
-| **9** | Historique & fichier backup | `C10` | ✅ 7 comptes sauvegardés (`0.07 s`), relais SMTP documenté en attente. |
-| **10** | Application `ROUNDCUBE-DMZ` | `C11` | ✅ Créée avec `192.168.20.5` et compte applicatif dédié (`roundcube-app`). |
-| **11** | Accès Roundcube | `C11` + HTTP | ✅ `http://192.168.20.5` HTTP 200 (Nginx actif ; Roundcube non installé documenté). |
-| **12** | Sessions & activités | `C12`, `C12b` | ✅ Session SSH `admin.m2 → adminsys@DMZ-WEB-01` enregistrée et rejouable. |
+| N° | Preuve attendue | Statut & Résultat observé |
+| :-: | :--- | :--- |
+| **1** | Actif `DMZ-WEB-01` & comptes | ✅ `192.168.20.5` dans `/DEFAULT/DMZ`, inventaire cohérent. |
+| **2** | Paramètre Ansible | ✅ `Isolation Docker pour Ansible` désactivée. |
+| **3** | Tâche `DISCOVERY-DMZ-01` | ✅ Configurée avec `adminsys` privilégié. |
+| **4** | Journal de découverte | ✅ **Succès** (`6.31 s`), 5 comptes Linux découverts et synchronisés. |
+| **5** | Tâche `ENVOI-TEST-DMZ` | ✅ Compte `pamtest` + vérification post-modification. |
+| **6** | Vérification `pamtest` | ✅ **Succès** (`6.36 s`) et `uid=1004(pamtest) gid=1005(pamtest)`. |
+| **7** | Préférences de chiffrement | ✅ Configuré pour `admin` et `admin.m2`, sans mot de passe visible. |
+| **8** | Tâche `BACKUP-ADMIN-DMZ-01` | ✅ *Mot de passe divisé*, 2 destinataires distincts (`admin`, `admin.m2`). |
+| **9** | Historique & fichier backup | ✅ 7 comptes sauvegardés (`0.07 s`), relais SMTP documenté en attente. |
+| **10** | Application `ROUNDCUBE-DMZ` | ✅ Créée avec `192.168.20.5` et compte applicatif dédié (`roundcube-app`). |
+| **11** | Accès Roundcube | ✅ `http://192.168.20.5` HTTP 200 (Nginx actif ; Roundcube non installé documenté). |
+| **12** | Sessions & activités | ✅ Session SSH `admin.m2 → adminsys@DMZ-WEB-01` enregistrée et rejouable. |
 
 ---
 
