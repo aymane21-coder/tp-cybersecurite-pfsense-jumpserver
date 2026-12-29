@@ -1,0 +1,28 @@
+# JumpServer v5.3.0-ce — Exemple de /opt/jumpserver/config/config.txt (anonymisé)
+# Remplacez les valeurs <CHANGE_ME> avant déploiement (générées automatiquement par quick_start.sh).
+
+SECRET_KEY=<CHANGE_ME_50_CHARS>
+BOOTSTRAP_TOKEN=<CHANGE_ME_32_CHARS>
+DEBUG=False
+LOG_LEVEL=ERROR
+
+# Ports d'écoute (HTTP/HTTPS et Koko SSH)
+HTTP_PORT=80
+HTTPS_PORT=443
+SSH_PORT=2222
+
+# Domaines / IP autorisés pour l'interface Web JumpServer
+# Adaptez l'IP WAN pfSense (ici 192.168.195.132) si vous utilisez le NAT lab
+DOMAINS=192.168.10.10,192.168.10.10:443,192.168.195.132:8443
+
+# Base de données PostgreSQL & Redis (conteneurs internes Docker)
+DB_ENGINE=postgresql
+DB_HOST=postgresql
+DB_PORT=5432
+DB_USER=postgres
+DB_PASSWORD=<CHANGE_ME_DB_PASSWORD>
+DB_NAME=jumpserver
+
+REDIS_HOST=redis
+REDIS_PORT=6379
+REDIS_PASSWORD=<CHANGE_ME_REDIS_PASSWORD>
